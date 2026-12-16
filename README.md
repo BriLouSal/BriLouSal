@@ -2,7 +2,7 @@
 
 **Computer Science Student | Software Engineer | AI & Backend Developer | Age: 19**
 
-Building software, engineering backend systems, automating development workflows, and exploring practical applications of artificial intelligence.
+Building software, engineering backend systems, automating development workflows, and continuing to empower teams and bring them to their fullest potential is my goal in collaborative workplaces.
 
 ---
 
@@ -163,4 +163,4 @@ The project explores low-level programming, memory management, modular assembly 
 
 ---
 
-*Building software. Engineering systems. Automating workflows. Creating intelligent solutions.*
+
