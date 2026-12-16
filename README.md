@@ -1,7 +1,6 @@
 # Brian Salinas
 
-**Computer Science Student | Software Engineer | AI & Backend Developer | Age: 19**
-
+**Computer Science Student | Software Engineer | Full-Stack Developer | AI Systems Developer | Backend Engineer | DevOps & Automation Developer | Systems Developer | FinTech Developer | Age: 19**
 Building software, engineering backend systems, automating development workflows, and continuing to empower teams and bring them to their fullest potential is my goal in collaborative workplaces.
 
 ---
