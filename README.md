@@ -86,26 +86,6 @@ The long-term vision is to support applications across architecture, constructio
 
 ---
 
-## 5. Dungeon Master
-**CPSC 355 — AArch64 Assembly RPG | University of Calgary**
-
-A terminal-based dungeon RPG developed collaboratively using ARMv8/AArch64 assembly language.
-
-The project explores low-level programming, memory management, modular assembly development, game logic, and player-state management.
-
-**Engineering Contributions**
-- Developed player information and menu interfaces.
-- Implemented player statistics and progression displays.
-- Developed randomized shop functionality and purchasing workflows.
-- Integrated currency management and player-stat updates.
-- Worked on shared player-state and database integration.
-- Developed movement-related interface functionality.
-- Configured Docker-based development environments and AArch64 build workflows.
-- Integrated and debugged multiple assembly modules across the team.
-
-**Technologies:** AArch64 Assembly, GNU Assembler, GNU Linker, Docker, Ubuntu, QEMU, VS Code.
-
----
 
 #  Technology Stack
 
