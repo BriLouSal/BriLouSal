@@ -17,7 +17,8 @@ A centralized investment platform designed to consolidate investment portfolios,
 
 **Engineering Highlights**
 - Designed and developed a full-stack investment research platform using Django.
-- Integrated SnapTrade for brokerage aggregation and Alpaca for paper trading.
+- Integrated SnapTrade for brokerage aggregation.
+- Centralized Investment Portfolio for Users.
 - Integrated financial market data providers.
 - Developed AI-assisted financial research using Anthropic Claude.
 - Implemented Redis caching and Celery background-processing workflows.
