@@ -48,24 +48,36 @@ An investment simulation platform designed to provide users with virtual trading
 ---
 
 ## 3. ARETE
-**Full-Stack Hackathon Project | Cross-Platform Developer Automation**
+**Full-Stack Hackathon Project | Technical Lead & Systems Integration**
 
-A collaborative full-stack application developed during a hackathon, with an emphasis on developer accessibility, reproducible environments, and automated project execution.
+A collaborative full-stack environmental intelligence platform integrating energy data, environmental analytics, carbon management, and grant discovery into a unified application.
 
-**Engineering Highlights**
-- Developed a C#/.NET executable launcher to simplify project initialization and execution for teammates.
-- Integrated PowerShell automation to orchestrate development workflows and reduce repetitive manual setup.
-- Implemented Git workflows, including repository updates, branch checkout, and branch creation.
-- Designed OS-aware execution workflows to accommodate different development environments.
-- Established Docker-based development environments to improve consistency across machines.
-- Developed VS Code task automation (`Ctrl + Shift + B`) to pull project updates and initialize Django and React/Vite services.
-- Created local runner scripts and streamlined frontend/backend startup workflows.
-- Reduced the technical barriers for teammates, allowing them to focus on application development rather than environment configuration.
+### Application Engineering
+- Centralized energy data to establish a consistent foundation for environmental features and analytics.
+- Integrated independently developed team modules into a cohesive full-stack application.
+- Integrated grant discovery functionality into the platform.
+- Extended the platform toward global applicability through generalized data integration.
+- Developed authentication, account management, and user onboarding workflows.
+- Implemented secure password recovery using single-use, time-limited tokens and asynchronous email delivery.
 
-**Technologies:** C#, .NET 10, Windows Forms, PowerShell, Python, Django, React, Vite, Docker, Git, VS Code.
+### Systems Architecture & Integration
+- Coordinated frontend and backend integration across multiple development branches.
+- Consolidated independently developed functionality into a unified application architecture.
+- Resolved integration conflicts and maintained compatibility between application components.
+- Investigated PostgreSQL migration dependencies and Supabase database connectivity.
 
-**Core Engineering Focus:** Developer Experience (DX), DevOps Automation, Cross-Platform Workflows, Environment Orchestration, Full-Stack Development.
+### Developer Experience & DevOps
+- Developed a C#/.NET 10 graphical launcher for automated project initialization.
+- Implemented Git synchronization, branch management, and interactive merge-conflict resolution.
+- Developed an independent executable self-update mechanism.
+- Established Docker-based reproducible development environments.
+- Automated Django and React/Vite service initialization using PowerShell and VS Code tasks.
+- Developed database backup, integrity verification, diagnostic, and centralized logging tooling.
+- Established automated regression testing for launcher functionality.
 
+**Technologies:** C#, .NET 10, Windows Forms, PowerShell, Python, Django, React, Vite, PostgreSQL, Supabase, Celery, Docker, Git, VS Code.
+
+**Core Engineering Focus:** Full-Stack Development, Systems Integration, Data Centralization, Environmental Intelligence, Developer Experience, DevOps Automation, Database Operations, Technical Leadership.
 ---
 
 ## 4. Centurion
