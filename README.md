@@ -48,7 +48,8 @@ An investment simulation platform designed to provide users with virtual trading
 ---
 
 ## 3. ARETE
-**Full-Stack Hackathon Project | Technical Lead & Systems Integration**
+**Full-Stack Hackathon Project | Technical Lead & Systems Integration | IN PRODUCTION**
+[ Visit Arete](https://arete-iri9.onrender.com/)
 
 A collaborative full-stack environmental intelligence platform integrating energy data, environmental analytics, carbon management, and grant discovery into a unified application.
 
