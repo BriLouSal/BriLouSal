@@ -98,33 +98,32 @@ The long-term vision is to support applications across architecture, constructio
 
 **Planned Technologies:** C#, Python, React, Vite, Django REST Framework, Blender, CUDA, Docker.
 --
-## 5. Investment Platfor
-**Full-Stack Club Portal, FinTech Analytics & Developer Control Center | In Active Development**
+## 5. Club Investment Platform
+**Full-Stack FinTech Portal, Market Intelligence & Developer Control Center | Private / In Development**
 
-A full-stack member portal and operations platform built for the Quantitative Finance Society, combining market intelligence, paper trading, networking events, role-based membership workflows, and a custom Windows developer launcher.
+A full-stack member portal and internal operations platform combining market intelligence, paper trading, networking events, role-based membership workflows, and a custom Windows developer launcher.
 
 ### Application & FinTech Engineering
 - Built a full-stack member and guest portal using Django, React, Vite, and Tailwind CSS with real-time account identity and role-aware navigation.
 - Implemented **Top Stocks** volume rankings powered by Alpaca’s screener API with a 5-minute cache and an automatic **FINRA** daily consolidated NMS off-exchange volume fallback.
 - Enhanced **Financial News** with ticker-based filtering and quick-pick chips so members can reorganize market headlines around specific stocks.
-- Integrated S&P 500 / FRED market mood analytics and Calgary **Networking Events** gated by verified membership (`is_a_member`).
-- Built an in-site **Membership Application & Review** workflow with approval/decline actions restricted to authorized reviewers (granting ordinary membership only).
+- Integrated S&P 500 / FRED market mood analytics and local **Networking Events** gated by verified membership.
+- Built an in-site **Membership Application & Review** workflow with approval/decline actions restricted to authorized reviewers.
 
 ### Security, Permissions & Database Operations
-- Developed a server-owned role and permission system (`PermissionEvent`, executive/developer delegation, and review rights) independent of Django flags.
-- Built a loopback-only **C# Permission Handler** (`08 Permission Handler`) inside the launcher with a searchable checklist table to toggle `is_a_member`, `is_verified`, `paper_trading`, and `is_active` across Docker Local PostgreSQL (`127.0.0.1`), SQLite, and Supabase.
-- Hardened local PostgreSQL inside Docker (bound exclusively to `127.0.0.1`) with automated backups, readiness checks, and a PostgreSQL/Supabase resource-scan script (`Test-DbCostHealth.ps1`) covering bloat, cache hit ratio, sequential scans, unused indexes, connection health, and slow queries.
+- Developed a server-owned role and permission system with executive/developer delegation and review rights independent of Django flags.
+- Built a loopback-only **C# Permission Handler** inside the launcher with a searchable checklist table to toggle `is_a_member`, `is_verified`, `paper_trading`, and `is_active` across Docker Local PostgreSQL (`127.0.0.1`), SQLite, and Supabase.
+- Hardened local PostgreSQL inside Docker (bound exclusively to `127.0.0.1`) with automated backups, readiness checks, and a PostgreSQL/Supabase resource-scan script covering bloat, cache hit ratio, sequential scans, unused indexes, connection health, and slow queries.
 - Integrated automated security auditing and Google OAuth / local admin enrollment safeguards.
 
 ### Developer Experience & Automation
-- Built and maintained a custom **C# Windows Forms Launcher** (`QfsLauncher.exe`) with full scrolling, administration views, diagnostics, security analysis, resource handling, and Git operations.
-- Engineered a resilient **Git pull/sync and conflict-resolution workflow** (pulling and syncing branches first, falling back to rebuilding the launcher first if a pull fails, plus binary `QfsLauncher.exe` conflict handling).
+- Built and maintained a custom **C# Windows Forms Launcher** with full scrolling, administration views, diagnostics, security analysis, resource handling, and Git operations.
+- Engineered a resilient **Git pull/sync and conflict-resolution workflow** (pulling and syncing branches first, falling back to rebuilding the launcher first if a pull fails, plus binary conflict handling).
 - Automated Django, Vite, and PowerShell build/test workflows backed by an 85+ test Django regression suite.
 
 **Technologies:** Python, Django, React, Vite, Tailwind CSS, C#, Windows Forms, PowerShell, PostgreSQL, Supabase, SQLite, Docker, Alpaca API, FINRA Data, FRED API, Git.
 
 **Core Engineering Focus:** Full-Stack Development, FinTech Data Integration, RBAC & Membership Workflows, Security Auditing, Database Operations, DevOps Automation, Developer Tooling.
-
 ---
 
 
